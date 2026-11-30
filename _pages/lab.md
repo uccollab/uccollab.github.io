@@ -139,7 +139,7 @@ We welcome application from B.Sc. and M.Sc. students who want to work on topics 
 <summary class="teaching-course-summary"><img class="expnlp-section-icon only-light" src="{{ '/assets/img/icons/job-light.png' | relative_url }}" alt="" aria-hidden="true" width="22" height="22"><img class="expnlp-section-icon only-dark" src="{{ '/assets/img/icons/job-dark.png' | relative_url }}" alt="" aria-hidden="true" width="22" height="22">Openings</summary>
 <div class="expnlp-section-scroll" markdown="1">
 
-- **Postdoctoral Researcher – Expert Judgment in LLMs, with a Focus on Cybersecurity** (January – December 2027, apply by 15 November 2026). <a href="{{ '/expnlp/postdoc-2027/' | relative_url }}">Read the full announcement</a>.
+- There are no openings at the moment.
 
 </div>
 </details>
