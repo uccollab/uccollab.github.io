@@ -30,12 +30,7 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/teaching/";
           },
-        },{id: "books-the-godfather",
-          title: 'The Godfather',
-          description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/books/the_godfather/";
-            },},{id: "news-invited-talk-a-persuasive-diet-coaching-chatbot-philips-research-eindhoven",
+        },{id: "news-invited-talk-a-persuasive-diet-coaching-chatbot-philips-research-eindhoven",
           title: 'Invited talk: “A persuasive diet-coaching chatbot” @Philips Research Eindhoven',
           description: "",
           section: "News",},{id: "news-seminar-between-language-and-behaviour-the-potential-of-text-generation-in-diet-coaching-sony-csl",
@@ -86,55 +81,10 @@ ninja.data = [{
           section: "News",},{id: "news-invited-talk-how-expert-is-your-expert-ai-in-the-real-world-cental-uclouvain",
           title: 'Invited talk: “How expert is your ‘expert AI’ in the real world? @CENTAL...',
           description: "",
-          section: "News",},{id: "news-we-re-hiring-expnlp-is-looking-for-a-postdoc-january-december-2027-to-work-on-expert-judgment-in-llms-with-a-focus-on-cybersecurity-apply-by-15-november-2026-happy-to-chat-about-it-at-emnlp-2026",
-          title: '📢 We’re hiring! ExpNLP is looking for a postdoc (January – December 2027)...',
+          section: "News",},{id: "news-closed-we-39-re-hiring-expnlp-is-looking-for-a-postdoc-january-december-2027-to-work-on-expert-judgment-in-llms-with-a-focus-on-cybersecurity-apply-by-15-november-2026-expnlp-postdoc-2027-happy-to-chat-about-it-at-emnlp-2026",
+          title: '[CLOSED] 📢 **We&amp;#39;re hiring!** ExpNLP is looking for a postdoc (January – December...',
           description: "",
-          section: "News",},{id: "projects-project-1",
-          title: 'project 1',
-          description: "with background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/1_project/";
-            },},{id: "projects-project-2",
-          title: 'project 2',
-          description: "a project with a background image and giscus comments",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/2_project/";
-            },},{id: "projects-project-3-with-very-long-name",
-          title: 'project 3 with very long name',
-          description: "a project that redirects to another website",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/3_project/";
-            },},{id: "projects-project-4",
-          title: 'project 4',
-          description: "another without an image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/4_project/";
-            },},{id: "projects-project-5",
-          title: 'project 5',
-          description: "a project with a background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/5_project/";
-            },},{id: "projects-project-6",
-          title: 'project 6',
-          description: "a project with no image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/6_project/";
-            },},{id: "projects-project-7",
-          title: 'project 7',
-          description: "with background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/7_project/";
-            },},{id: "projects-project-8",
-          title: 'project 8',
-          description: "an other project with a background image and giscus comments",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/8_project/";
-            },},{id: "projects-project-9",
-          title: 'project 9',
-          description: "another project with an image 🎉",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/9_project/";
-            },},{id: "teachings-deep-learning-for-natural-language-processing-2025",
+          section: "News",},{id: "teachings-deep-learning-for-natural-language-processing-2025",
           title: 'Deep Learning For Natural Language Processing 2025',
           description: "Complete crash-course on Natural Language Processing. From basic text classification, all the way to Large Language Models, Reinforcement Learning From Human Feedback etc.",
           section: "Teachings",handler: () => {
