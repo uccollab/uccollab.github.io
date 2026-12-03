@@ -50,7 +50,7 @@ At ExpNLP, we focus on real-world applications of AI to complex, high-stakes use
 Some of our current directions:
 
 - **Evaluating AI in expert domains:** understanding the strengths and limitations of AI where errors are costly.
-- **Modelling expert judgment:** capturing heterogenous decision-making in experts, when there is no single right answer.
+- **Modelling expert judgment:** capturing heterogeneous decision-making in experts, when there is no single right answer.
 - **Integrating multimodal data:** experts deal with many forms of information beyond text. AI must combine these to support experts' real workflows.
 - **AI as a collaborator:** we aim to design AI systems that assist rather than replace domain experts, enabling better decisions.
 
@@ -113,7 +113,7 @@ Some of our current directions:
 <summary class="teaching-course-summary"><img class="expnlp-section-icon only-light" src="{{ '/assets/img/icons/thesis-light.png' | relative_url }}" alt="" aria-hidden="true" width="22" height="22"><img class="expnlp-section-icon only-dark" src="{{ '/assets/img/icons/thesis-dark.png' | relative_url }}" alt="" aria-hidden="true" width="22" height="22">Student Theses</summary>
 <div class="expnlp-section-scroll" markdown="1">
 
-We welcome application from B.Sc. and M.Sc. students who want to work on topics relevant to the lab vision. If you are interested, feel free to <a href="mailto:simone.balloccu@tu-darmstadt.de">contact Dr. Simone Balloccu</a>. Include a grades transcript, CV, and initial proposal PDF (or at least a topic proposal).
+We welcome applications from B.Sc. and M.Sc. students who want to work on topics relevant to the lab vision. If you are interested, feel free to <a href="mailto:simone.balloccu@tu-darmstadt.de">contact Dr. Simone Balloccu</a>. Include a grades transcript, CV, and initial proposal PDF (or at least a topic proposal).
 
 ### Concluded
 
