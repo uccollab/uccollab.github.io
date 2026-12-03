@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <style>
+    .o{fill:#FA3C00}.p{fill:#FAA175}.k{fill:#2C2A2A}
+    .ts{stroke-linejoin:round;stroke-width:6}
+    .o.ts{stroke:#FA3C00}.k.ts{stroke:#2C2A2A}
+    @media (prefers-color-scheme: dark){.k{fill:#FFFFFF}.k.ts{stroke:#FFFFFF}}
+  </style>
+  <circle class="o" cx="15" cy="15" r="15"/>
+  <rect class="k" x="35" y="0" width="30" height="30" rx="6"/>
+  <polygon class="o ts" points="73,3 73,27 97,27"/>
+  <path class="p" d="M0 39a4 4 0 0 1 4-4H30A30 30 0 0 1 0 65z"/>
+  <circle class="k" cx="50" cy="50" r="15"/>
+  <rect class="o" x="70" y="35" width="30" height="8" rx="4"/>
+  <rect class="o" x="70" y="46" width="30" height="8" rx="4"/>
+  <rect class="o" x="70" y="57" width="30" height="8" rx="4"/>
+  <polygon class="k ts" points="3,73 27,73 27,97"/>
+  <rect class="o" x="35" y="70" width="30" height="30" rx="6"/>
+  <circle class="p" cx="85" cy="85" r="15"/>
+</svg>
